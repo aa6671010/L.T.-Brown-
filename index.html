@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L.T. BROWN 家長服務門戶</title>
+    <style>
+        :root {
+            --bg-color: #f7f5f0;        /* 輕盈的米布朗色底色 */
+            --dark-blue: #092544;       /* 主視覺深藍色 */
+            --accent-red: #d31133;      /* 點綴紅色 */
+            --text-dark: #092544;       /* 主要文字深藍 */
+            --text-muted: #5c6bc0;      /* 說明文字藍灰 */
+            --card-bg: #ffffff;         /* 卡片背景純白 */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Microsoft JhengHei", sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 20px;
+        }
+
+        .wrapper {
+            max-width: 450px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        /* 頁首：極簡文字風格 */
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        header h1 {
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--dark-blue);
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 15px;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        /* 傳送門卡片清單 */
+        .portal-container {
+            display: block;
+        }
+
+        .portal-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 22px 24px;
+            margin-bottom: 20px;
+            text-decoration: none;
+            display: block;
+            border: 1px solid rgba(9, 37, 68, 0.08);
+            box-shadow: 0 4px 12px rgba(9, 37, 68, 0.03);
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .card-layout {
+            display: flex;
+            align-items: center;
+        }
+
+        .icon-box {
+            width: 52px;
+            height: 52px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        /* 成績單查詢：深藍色調 */
+        .card-report .icon-box {
+            background-color: rgba(9, 37, 68, 0.06);
+        }
+        .card-report .icon-svg {
+            fill: var(--dark-blue);
+        }
+
+        /* 線上請假：紅色調 */
+        .card-leave .icon-box {
+            background-color: rgba(211, 17, 51, 0.06);
+        }
+        .card-leave .icon-svg {
+            fill: var(--accent-red);
+        }
+
+        .text-box {
+            flex-grow: 1;
+            padding-left: 18px;
+            padding-right: 12px;
+        }
+
+        .card-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+
+        .card-desc {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        .arrow-svg {
+            fill: #b0bec5;
+            transition: transform 0.3s ease, fill 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        /* LINE 內點擊動態回饋 */
+        .portal-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(9, 37, 68, 0.12);
+            border-color: var(--dark-blue);
+        }
+
+        .portal-card:hover .arrow-svg {
+            fill: var(--dark-blue);
+            transform: translateX(4px);
+        }
+
+        .portal-card:active {
+            transform: translateY(-1px);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 12px;
+            color: var(--text-muted);
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <!-- 頁首：純文字呈現 -->
+    <header>
+        <h1>L.T. BROWN 家長服務專區</h1>
+        <p>請點選下方項目快速處理相關學校業務</p>
+    </header>
+
+    <!-- 快捷按鈕區 -->
+    <div class="portal-container">
+        
+        <!-- 項目一：成績單查詢系統 -->
+        <a href="https://script.google.com/a/macros/ltbrown.hcc.edu.tw/s/AKfycbwsN7RyxBhe8eyFIowJRmyIFYc3WEIygvE0uciuGxA/dev" class="portal-card card-report" target="_blank">
+            <div class="card-layout">
+                <div class="icon-box">
+                    <svg class="icon-svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 16H6c-.55 0-1-.45-1-1V6c0-.55.45-1 1-1h12c.55 0 1 .45 1 1v12c0 .55-.45 1-1 1zm-7-4h2v2h-2zm0-8h2v6h-2z"/>
+                    </svg>
+                </div>
+                <div class="text-box">
+                    <div class="card-title">學期成績單查詢</div>
+                    <div class="card-desc">查閱學生的 Report Card 成績表現報告與評語。</div>
+                </div>
+                <svg class="arrow-svg" width="20" height="20" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+                </svg>
+            </div>
+        </a>
+
+        <!-- 項目二：線上請假系統 -->
+        <a href="https://script.google.com/a/macros/ltbrown.hcc.edu.tw/s/AKfycbw_6OYenGGWT2oVxxH2B_3kPEF13M-Y4f1osvs66LP_seEMiEqORYysKdcVu38urL_NRg/exec" class="portal-card card-leave" target="_blank">
+            <div class="card-layout">
+                <div class="icon-box">
+                    <svg class="icon-svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/>
+                    </svg>
+                </div>
+                <div class="text-box">
+                    <div class="card-title">線上請假系統</div>
+                    <div class="card-desc">送出學生的請假申請、提交假單並追蹤審核進度。</div>
+                </div>
+                <svg class="arrow-svg" width="20" height="20" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+                </svg>
+            </div>
+        </a>
+
+    </div>
+
+    <footer>
+        <p>© 2022 L.T. BROWN SCHOOL · 家長行動端門戶</p>
+    </footer>
+</div>
+
+</body>
+</html>
